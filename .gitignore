@@ -1,0 +1,23 @@
+# Client data — never commit personal data
+input/Kristina/
+input/Marieta/
+input/*/
+
+# Keep only the template folder
+!input/_template/
+!input/_template/**
+
+# Generated client reports
+output/*.md
+output/*.html
+output/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
