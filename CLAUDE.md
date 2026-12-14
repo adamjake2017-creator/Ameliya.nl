@@ -129,7 +129,7 @@ De bronnen zijn input; de output is de persoon, niet hun data.
 - `birth_chart.pdf` of `birth_chart.md` — Geboortehoroscoop (tekens, huizen, planeten, aspecten)
 
 ### Intakeformulier (optioneel maar sterk aanbevolen)
-- `intake.md` — vijf persoonlijke antwoorden van de klant zelf
+- `intake.md` — persoonlijke antwoorden van de klant zelf, in twee delen: de vijf kernvragen en de persoonlijke verdieping
 
 **Als er een intake aanwezig is, doe dan het volgende:**
 
@@ -139,6 +139,13 @@ De bronnen zijn input; de output is de persoon, niet hun data.
 4. Gebruik vraag 3 (wat wil je dat het rapport geeft) om de toon van het hele rapport te kalibreren. Iemand die "toestemming" zoekt krijgt een ander rapport dan iemand die "richting" wil.
 5. Gebruik vraag 4 (wat je nooit kon uitleggen) als bron voor de meest persoonlijke zinnen in het rapport. Citeer niet letterlijk, maar verwerk de essentie in de taal van het rapport. Dit is de meest krachtige input.
 6. Gebruik vraag 5 (droom over drie jaar) als fundament voor de slotafdeling "Your Highest Potential." Weef de eigen droom van de persoon terug als bevestiging dat die richting klopt.
+
+**Persoonlijke verdieping (optionele extra velden, toegevoegd oktober 2026):**
+
+7. **Woonland nu**, als dit afwijkt van het geboorteland: verwerk dit in sectie I (De Ideale Woonomgeving), náást de geboorteplaats, niet in plaats ervan. Het rapport mag spreken over waar iemand nu leeft, niet alleen over waar hij geboren is.
+8. **Gemoedstoestand**: bepaalt uitsluitend de openingszinnen van sectie A (Het Grote Portret). Ontmoet de lezer waar hij nu staat, voordat je verder gaat. Gebruik dit nergens anders in het rapport.
+9. **Dier, kleur, quote of persoon die bij iemand past**: wordt het terugkerende beeld door het hele rapport heen, net zoals je anders zelf een beeld zou verzinnen (een rivier, een samenvloeiing, vuur en water). Harde regel: nooit letterlijk citeren of verklaren ("je houdt van Rumi, daarom…"). Laat het alleen doorklinken als sfeer, kleur en beeldtaal, nooit als uitleg.
+10. **Specifieke vraag** (over liefde, werk, of een ander onderwerp): gebruik dit als lens om de betreffende sectie dieper en gerichter te maken, zoals je dat al doet met vraag 1 en 2. **Beantwoord de vraag nooit letterlijk of voorspellend.** Geen "ja, je vindt dit jaar de liefde", geen concrete uitspraken over de toekomst. Het rapport verdiept het gebied waar de vraag over gaat, het beantwoordt de vraag niet als een orakel.
 
 **Als er geen intake is:** genereer het rapport puur op basis van de drie profiel-bestanden. Het rapport zal goed zijn, maar minder persoonlijk.
 

@@ -36,7 +36,7 @@ input/fatima_el_amrani/
 
 **Het intakeformulier (intake.md)**
 
-Kopieer het bestand `input/_template/intake.md` naar de map van de persoon en laat de klant de vijf vragen invullen. Het rapport wordt hierdoor persoonlijker en directer — de klant herkent er zichzelf direct in, omdat zijn of haar eigen woorden en situatie erin verwerkt zijn.
+Kopieer het bestand `input/_template/intake.md` naar de map van de persoon en laat de klant de vragen invullen: eerst de vijf kernvragen, daarna optioneel een persoonlijke verdieping (gemoedstoestand, woonland, een dier/kleur/quote die bij hen past, een specifieke vraag). Het rapport wordt hierdoor persoonlijker en directer, de klant herkent er zichzelf direct in, omdat zijn of haar eigen woorden en situatie erin verwerkt zijn.
 
 Het intakeformulier is optioneel. Zonder intake wordt het rapport gegenereerd op basis van de drie profielbestanden alleen.
 
